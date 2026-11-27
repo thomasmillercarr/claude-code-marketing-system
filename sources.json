@@ -1,0 +1,30 @@
+{
+  "repositories": [
+    {
+      "id": "corey",
+      "url": "https://github.com/coreyhaines31/marketingskills.git",
+      "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "role": "Strategy, copy, CRO, email, paid, growth",
+      "exclude": ["skills/seo-audit/", "skills/ai-seo/", "skills/schema/", "skills/programmatic-seo/", "skills/site-architecture/"]
+    },
+    {
+      "id": "seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo.git",
+      "commit": "5d7d85ef32ade08dd4265cb678af8357ca6e6098",
+      "role": "SEO and AI search",
+      "exclude": ["extensions/", "skills/seo-dataforseo/", "skills/seo-posthog/", "skills/seo-shopify/", "skills/seo-image-gen/"]
+    },
+    {
+      "id": "last30days",
+      "url": "https://github.com/mvanhorn/last30days-skill.git",
+      "commit": "3fd946546afddc2096ab955f3abb223ed59f52ce",
+      "role": "Recent audience and market research"
+    },
+    {
+      "id": "noslop",
+      "url": "https://github.com/petergyang/no-ai-slop.git",
+      "commit": "000650b156983f5159695b441477f4e63b25dc85",
+      "role": "Final edit for AI writing patterns"
+    }
+  ]
+}
