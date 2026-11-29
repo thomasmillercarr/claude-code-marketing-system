@@ -17,9 +17,13 @@ Pick the one skill that fits the job. Add a second only when it does something t
 | What people are saying right now (Reddit, X, YouTube, web) | `last30days--last30days` |
 | SEO audits, technical SEO, schema, local, international, AI search (GEO) | `seo--*` |
 | Strategy, positioning, offers, copy, CRO, email, ads, launches, growth | `corey--*` |
-| Last pass on finished prose | `noslop--no-ai-slop` |
+| Writing or editing any copy | `draft-loop` (it runs `noslop--no-ai-slop` as its last step) |
 
 Run the SEO audit from one source only. Treat social research as signal to check, not proof.
+
+## Gates (these run whatever the specialist)
+- Before building any sequence, outbound campaign or ad spend: `hand-first`. If it says wait, wait.
+- Before anything goes to a UK audience (email, DM, ad, page, prices, reviews): `uk-check`. A fail gets fixed or flagged to the user before approval is asked for.
 
 ## Rules
 1. Keep facts, sources, guesses and recommendations apart. Never invent customers, quotes, numbers, rankings or results.

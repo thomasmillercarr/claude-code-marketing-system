@@ -3,7 +3,7 @@
 
 Usage: python3 install.py [TARGET] [--latest]
 
-Copies the orchestrator skill and context template, then fetches each source in
+Copies this package's own skills and the context template, then fetches each source in
 sources.json at its pinned commit and installs its skills as <id>--<folder>.
 --latest ignores the pins and uses each repository's default branch.
 """
@@ -62,10 +62,12 @@ def main():
               ("research", "strategy", "production", "measurement"))):
         os.makedirs(d, exist_ok=True)
 
-    # Package-owned files. Existing context and unrelated skills are left alone.
-    orch = os.path.join(skills, "marketing-orchestrator")
-    shutil.rmtree(orch, ignore_errors=True)
-    shutil.copytree(os.path.join(HERE, ".claude", "skills", "marketing-orchestrator"), orch)
+    # Package-owned skills and files. Existing context and unrelated skills are left alone.
+    own = os.path.join(HERE, ".claude", "skills")
+    for name in sorted(os.listdir(own)):
+        dest = os.path.join(skills, name)
+        shutil.rmtree(dest, ignore_errors=True)
+        shutil.copytree(os.path.join(own, name), dest)
     copy_if_missing(os.path.join(HERE, "templates", "context.md"), os.path.join(work, "context.md"))
     shutil.copy2(os.path.join(HERE, "CLAUDE.md"), os.path.join(target, "CLAUDE.marketing.md"))
     for name, line in (("CLAUDE.md", "@CLAUDE.marketing.md"), (".gitignore", ".marketing/upstream/")):
