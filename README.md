@@ -20,7 +20,7 @@ The libraries are good at writing marketing. They were built mostly for US softw
 | Skill | What it does |
 |---|---|
 | `uk-check` | Reads a draft, list or page and checks it against PECR, UK GDPR, the DMCC Act and the CAP Code. You get a pass, fail or unknown for each rule, with the evidence and a fix. Corey's prospecting skill covers PECR for cold email; this runs them on every message whichever skill wrote it, and adds fake reviews, drip pricing and ad claims. Links to the ICO, CMA and ASA guidance; rules last checked November 2026. |
-| `hand-first` | Runs before any sequence or ad spend. Checks the domain's SPF, DKIM and DMARC, whether the list is legal, and whether 10 to 20 hand-sent messages got a positive reply. If not, the build waits. I wrote it after sending over 500 automated pitches with no replies, having automated before checking deliverability or testing by hand. |
+| `preflight` | Runs before any sequence or ad spend. Checks the domain's SPF, DKIM and DMARC records, sends a test to Gmail and Outlook, and runs `uk-check` on the list. For ads, it checks tracking fires and that a budget cap and stop date are set. If anything fails, the build waits. |
 | `draft-loop` | Writes a brief, drafts, then scores the copy on 10 checks: sourced claims, numbers instead of adjectives, active voice, one ask, plain words. It fixes what fails, at most twice, then runs no-ai-slop. Orwell's six rules are built in. |
 | `marketing-orchestrator` | Picks one specialist per job and calls the three above at the right points. |
 
@@ -66,7 +66,7 @@ The installer refuses any source without a licence file.
 ## What it won't do
 
 - Set up MCP servers, API keys or connections to ad accounts.
-- Publish, send or spend anything. The orchestrator asks first, and `hand-first` can't send at all.
+- Publish, send or spend anything. The orchestrator asks first, and `preflight` can't send at all.
 - Rewrite upstream skills. It changes the `name:` line and nothing else.
 
 Some upstream skills run scripts (last30days searches the web and uses any API keys you give it). Read them before you use them. Pinning means you only need to review each version once.

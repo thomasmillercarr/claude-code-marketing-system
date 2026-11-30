@@ -64,6 +64,8 @@ def main():
 
     # Package-owned skills and files. Existing context and unrelated skills are left alone.
     own = os.path.join(HERE, ".claude", "skills")
+    for retired in ("hand-first",):  # renamed skills from earlier versions
+        shutil.rmtree(os.path.join(skills, retired), ignore_errors=True)
     for name in sorted(os.listdir(own)):
         dest = os.path.join(skills, name)
         shutil.rmtree(dest, ignore_errors=True)

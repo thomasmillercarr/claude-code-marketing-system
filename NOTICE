@@ -2,7 +2,7 @@ Claude Code Marketing System
 Copyright (c) 2026 Thomas Miller Carr. MIT licence (see LICENSE).
 
 This repository contains no third-party code or skill content. Its own skills
-(marketing-orchestrator, uk-check, hand-first, draft-loop) are original work
+(marketing-orchestrator, uk-check, preflight, draft-loop) are original work
 under the MIT licence. uk-check summarises public UK guidance from the ICO,
 CMA and ASA and links to it; it is not legal advice.
 

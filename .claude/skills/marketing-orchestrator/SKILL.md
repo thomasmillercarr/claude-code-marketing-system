@@ -22,7 +22,7 @@ Pick the one skill that fits the job. Add a second only when it does something t
 Run the SEO audit from one source only. Treat social research as signal to check, not proof.
 
 ## Gates (these run whatever the specialist)
-- Before building any sequence, outbound campaign or ad spend: `hand-first`. If it says wait, wait.
+- Before building any sequence, outbound campaign or ad spend: `preflight`. If it says wait, wait.
 - Before anything goes to a UK audience (email, DM, ad, page, prices, reviews): `uk-check`. A fail gets fixed or flagged to the user before approval is asked for.
 
 ## Rules
